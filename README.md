@@ -76,3 +76,8 @@ Visual Studio나 .NET SDK 없이, .NET Framework에 포함된 C# 컴파일러로
 | `NoLock.ico` | 앱 아이콘 |
 | `app.manifest` | 권한, Windows 호환성, 화면 배율 설정 |
 | `build.cmd` | 빌드 스크립트 |
+| `LICENSE` | 라이선스 전문 |
+
+## 라이선스
+
+이 프로젝트에는 [MIT 라이선스](LICENSE)가 적용됩니다.
